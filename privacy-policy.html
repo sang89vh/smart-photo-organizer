@@ -12,10 +12,10 @@
 </head>
 <body>
 <h1>Privacy Policy</h1>
-<p>Photo Organizer (Smart Photo Organizer &amp; Cleaner) by SSG Team. Effective December 12, 2026.</p>
+<p>Photo Organizer (Smart Photo Organizer &amp; Cleaner) by SSG Team. Effective December 27, 2026.</p>
 
 <h2>Summary</h2>
-<p>Your photos, the text in them and everything the app learns about them stay on your device. The app has no account, no ads, no tracking and no server that receives your data.</p>
+<p>Your photos, the text in them and everything the app learns about them stay on your device. There is one exception, and you control it: if you use Cloud Backup, copies of the photos and videos you choose are sent to the storage account or folder you connect. The app has no account of its own, no ads, no tracking and no server that receives your data.</p>
 
 <h2>What the app reads</h2>
 <p>With your permission, the app reads the photos and videos you share with it through iOS (all photos, or only the ones you select). It reads metadata such as dates, sizes and dimensions. It analyzes small versions of images on your device to find identical copies and similar shots, to measure sharpness and brightness, and to read text and QR codes in screenshots. To group photos by place, the app looks up place names in a list stored in the app, so your photos’ locations are never sent anywhere.</p>
@@ -24,15 +24,37 @@
 <ul>
   <li>An index of metadata and analysis results (categories, quality scores, image fingerprints, duplicate groups, your selections). It is stored only on your device and excluded from backups.</li>
   <li>Text read from screenshots is stored only if you turn on “Save Screenshot Text for Search”. Turning it off deletes the stored text.</li>
-  <li>The app never copies your photos into its own storage.</li>
+  <li>If you use Cloud Backup: the name of the connected account or folder, its storage numbers, and a list of which photos were backed up under which file name. It is excluded from device backups, except the account name and your choices, which are part of the app’s settings. Sign-ins are kept in the Keychain of this device only.</li>
+  <li>Photos and videos you add to the Private Vault: encrypted copies in the app’s own storage, excluded from device backups.</li>
+  <li>Which photos you have already seen in Swipe Review. It stays on your device.</li>
+  <li>Apart from the Private Vault, the app does not keep copies of your photos. During a backup it makes temporary copies of at most about 1&nbsp;GB, or of one larger file, and deletes each one when it has been sent.</li>
 </ul>
+<h2>Private Vault</h2>
+<p>The vault is empty until you add photos or videos to it. The copies, their thumbnails, folder names, dates and locations are encrypted on your device. The vault opens with the code you choose, with Face ID or Touch ID if you turn that on, or with your 12-word recovery phrase. Face ID and Touch ID are handled by iOS; the app never receives your face or fingerprint data.</p>
+<p><strong>The vault has no backup.</strong> It exists only on this device. Deleting the app, or losing or erasing the device, deletes the photos in it. We do not know your code or your recovery phrase and cannot open your vault.</p>
+<p>When you delete the originals after adding photos to the vault, the app also deletes what its index stored about them.</p>
+
+<h2>Ask and Swipe Review</h2>
+<p>Ask is a chat for finding and tidying your photos. What you type is understood on your device, on supported devices with Apple’s on-device model. It is not sent anywhere, and messages are not saved after the app closes. In Swipe Review you keep or mark photos one at a time; nothing is deleted until you confirm the list. Swipe Review never downloads originals from iCloud.</p>
+
 <h2>Faces, cats and dogs</h2>
-<p>Face and pet analysis is off until you turn on “Group People and Pets”. When it is on, the app looks for faces, cats and dogs in your photos to build albums such as People, Group photos, Cats and Dogs. It does not identify who anyone is. The analysis runs on your device. It stores the positions of faces and pets in each photo, and numeric descriptions of each face and pet, in the app’s local index only, which is excluded from backups. Nothing is uploaded. Turning the setting off, or tapping Settings &gt; Delete Face and Pet Data, deletes all of it. Face and pet data is never used to delete photos or to suggest photos to delete.</p>
+<p>Face and pet analysis is off until you turn on “Group People and Pets”. When it is on, the app looks for faces, cats and dogs in your photos to build albums such as People, Group photos, Cats and Dogs. It does not identify who anyone is. The analysis runs on your device. It stores only the positions of faces and pets in each photo, in the app’s local index, which is excluded from backups. Nothing is uploaded. Turning the setting off, or tapping Settings &gt; Delete Face and Pet Data, deletes all of it. Face and pet data is never used to delete photos or to suggest photos to delete.</p>
 
 <p>You can delete all stored analysis at any time in Settings &gt; Delete Analysis Data. This does not affect your photos. Deleting the app also deletes everything it stored.</p>
 
+<h2>Cloud Backup</h2>
+<p>Cloud Backup is off until you connect a destination: a folder in the Files app, Google Drive, OneDrive or Dropbox. Before you connect one, the app shows what will be sent, where, who can see it and how to stop.</p>
+<ul>
+  <li><strong>What is sent.</strong> When you tap Back Up Now: the original files of the photos and videos you chose, and the edited version if there is one, with the information saved in them, such as date, camera and place. Nothing the app learned about your photos is sent. Hidden photos and photos in the Private Vault are never sent.</li>
+  <li><strong>Where it goes.</strong> Directly from your device to the account you signed in to, into one folder. We have no server. We never receive your photos, your account name, your password or your sign-in.</li>
+  <li><strong>What the app can see there.</strong> Only files in its own folder. It adds files and never changes or deletes any.</li>
+  <li><strong>Who else can see it.</strong> The provider stores your files under its own terms and privacy policy: <a href="https://policies.google.com/privacy">Google</a>, <a href="https://privacy.microsoft.com/privacystatement">Microsoft</a>, <a href="https://www.dropbox.com/privacy">Dropbox</a>. A folder in Files belongs to iCloud Drive or to the storage app you picked.</li>
+  <li><strong>How to stop.</strong> Settings &gt; Cloud Backup &gt; Disconnect. The app gives up its access where the provider allows that, and deletes the sign-in, the account name and the backup list from your device. Files already in your cloud stay until you delete them there. You can also remove the app’s access at the provider; for Microsoft accounts at <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a>.</li>
+</ul>
+<p>Photo Organizer’s use of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. It is used only to back up your photos. It is not sold, not used for advertising, and not read by people.</p>
+
 <h2>What leaves your device</h2>
-<p>Nothing from your library. The app does not upload photos, screenshot text, face data or analysis results, and it contains no third-party analytics or advertising SDKs. Usage events (for example “scan completed”) are only written to your device’s system log, as counts and ranges, never with photo content or search terms.</p>
+<p>Nothing from your library, except the copies you send with Cloud Backup. The app does not upload other photos, screenshot text, face data or analysis results, and it contains no third-party analytics or advertising SDKs. Usage counts are kept in memory only while the app is open. They are never saved or sent. For the Private Vault, they say only that a vault was created or opened, never how many or which photos it holds.</p>
 <p>Purchases are handled by Apple through the App Store. SSG Team receives no payment card details.</p>
 
 <h2>Apple Intelligence</h2>
